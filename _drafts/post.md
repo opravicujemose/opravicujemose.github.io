@@ -1,12 +1,12 @@
 ---
 layout: 	post
-title:  	"Interventni zakon: vroča ponudba za Slovenijo 🔥"
-number: 	"#339 aka S07E67"
+title:  	"Delovna kopija 💾"
+number: 	"#340 aka S07E68"
 categories:	epizode
-permalink:	/339/
-tagline: 	"Zdravo. Tokrat se v garaži ne bomo spremenili v avto, interventni zakon preverimo pri treh LLM-jih, nato pa od kapice in neprofitnih stanovanj zavijemo še do strahu pred peklom, moških hobijev in sprehajalcev psov."
-image:		/assets/img/339@2x.jpg
-cover:		/assets/img/cover/339 img@2x.png
+permalink:	/340/
+tagline: 	"Zdravo. Tokrat ne vemo, kje smo in kam gremo, zato se raje lotimo podcasta o blaginji, se vprašamo, kdo bo prvi pred zid ob prihajajoči revoluciji, in ugotovimo, da so privatni vrtci mit, interventni zakon pa igra s številkami."
+image:		/assets/img/340@2x.jpg
+cover:		/assets/img/cover/340 img@2x.png
 apple:		
 overcast:	
 podkite:	
@@ -18,13 +18,14 @@ youtube:
 embed:		
 podfollow:	
 published:	false
-date: 		2026-11-22 06:00 +0200
-tags: [Zadnja priložnost, Ana Roš, Blaž Brodnjak, davčna kapica, davčna razbremenitev, domače živali, Fiskalni svet, hobiji, hrana, hvalazavseribe.si, interventni zakon, krščanstvo, minimalna plača, morala, moški, nova višja plača, smrt, socialna stanovanja, strah, umetna inteligenca]
+date: 		2026-11-29 06:00 +0200
+tags: [Zadnja priložnost, Balkanski špijun, denar, George Carlin, Giordano Bruno, hvalazavseribe.si, interventni zakon, Ljubljana, mega-cerkev, referendumi, vera, volitve, vrtci]
+cover_hint:	večer v rimu, temen trg, ki ga osvetljuje grmada (ogenj), na katerem gori neznani fizik (postavi v čas, ko so v rimu zakurili Giordana Bruna)
 ---
 
-Zdravo. Tokrat se lotimo interventnega zakona, ki naj bi po Janševo bil zadnja priložnost za vrnitev Slovenije na prave tirnice. Za mnenje povprašamo tri velike jezikovne modele in ugotovimo, da je račun previsok za preveč meglene rezultate. Kapica pri 7500 € bruto bo najbolj pomagala tistim, ki že imajo veliko. 
+Zdravo. Tokrat začnemo z vprašanjem, v koliko slovenskih družinah je kdajkoli izrečen stavek "Oče, nedelja je! Hvala, da gremo skupaj k maši." in se počasi prelevimo v lastno evangeličansko oddajo, kjer vam obljubimo, da se bodo vse vaše molitve uresničile. Če ne, ste pa premalo nakazali. Dotaknite se ekrana, [hvalazavseribe.si](https://hvalazavseribe.si) in energija bo potekla.
 
-Nato se posvetimo ideji neprofitnih stanovanj, ki bi jih morala zgraditi država, in vprašanju, ali bi to res znižalo najemnine ali samo še enkrat okrepilo lastnike. Vmes tudi o tem, da se moški družijo ob hobijih, o stigmatizaciji sprehodov, psih, strahu pred peklom in Ani Roš.
+Vmes obdelamo Platonovo idejo, da bi vse čez določeno starost poslali "na deželo" (v Maribor), javne in privatne vrtce (kjer ugotovimo, da je za ta denar javni dejansko kar v redu) in se spomnimo na referendum ter drugi krog županskih volitev. Še to: matematiki bodo šli prvi pred zid (in ne marketingarji), fizike pa bomo prižigali namesto ulične razsvetljave.
 
 {% include player.html %}
 {% include poslusaj.html %}
@@ -33,8 +34,9 @@ Nato se posvetimo ideji neprofitnih stanovanj, ki bi jih morala zgraditi država
 
 #### Zapiski
  
-- 📊 [Fiskalni svet oceni interventni zakon](https://www.fs-rs.si/) - neodvisna fiskalna institucija ocenjuje, da bo zakon stal okoli 1,2 milijarde EUR, vlada pa govori o 600 milijonih, razlika je le za polovico
-- 🏦 [Blaž Brodnjak](https://en.wikipedia.org/wiki/NLB_Group) - predsednik uprave NLB, ki bi po novi davčni kapici pri plači okoli 15.000 EUR mesečno pridobil približno 1700 EUR neto več na mesec
-- ✈️ [Kontrolorji letenja v Sloveniji](https://www.sloveniacontrol.si/) - druga najvišja povprečna plača v državi, zato bi davčna kapica pri njih imela največji učinek na "zadrževanje kadrov"
-- 🏛️ [New Deal Franklina D. Roosevelta](https://en.wikipedia.org/wiki/New_Deal) - ameriški program državnih vlaganj iz 30. let, s katerim primerjamo predlog, da bi država sama gradila najemna stanovanja in tako znižala tržne cene
-- 🍽️ [Hiša Franko - novoletni meni Ane Roš](https://www.hisafranko.com/) - cena ta malo boljšega menija z vinsko spremljavo znaša okoli 1800 EUR, kar je približno mesec dni obrokov po 10-12 EUR z dvema flašama Radgonske srebrne na dan 
+- 🙏 [Aleš Štrancar: "Oče, nedelja je! Hvala, da gremo skupaj k maši."](https://www.reddit.com/r/Slovenia/comments/1xzbmr8/ale%C5%A1_%C5%A1trancar_o%C4%8De_nedelja_je_hvala_da_gremo/) - Aleš Štrancar se svojemu očetu zahvaljuje, da so šli v nedeljo skupaj k maši. Z drugimi besedami stavek, ki ga noben otrok še nikoli izrekel prostovoljno. 
+- 🎵 [Phil Collins - Jesus He Knows Me](https://www.youtube.com/watch?v=k2M1Vjkb4F4) - znameniti komad o televangelistih in prosperity gospel, ki ga parafraziramo ob ideji o lastnem preacher podcastu s "touch the screen" formatom 
+- 🎭 [George Carlin o Bogu in denarju](https://www.youtube.com/watch?v=MeSSwKffj9o) - ameriški komik, ki je pronicljivo ugotovil, da Bog vse vidi in vse zmore, ampak nekako vedno rabi denar 
+- 🔥 [Giordano Bruno](https://sl.wikipedia.org/wiki/Giordano_Bruno) - italijanski filozof in dominikanec, ki so ga leta 1600 sežgali na Campo de' Fiori v Rimu, pravijo pa, da je bil trg tisti večer res lepo razsvetljen 
+- 🎬 [Balkanski špijun](https://sl.wikipedia.org/wiki/Balkanski_%C5%A1pijun) - kultni jugoslovanski film iz leta 1984, iz katerega si sposodimo enega od citatov 
+- 🗳️ [Referendum o interventnem zakonu](https://www.rtvslo.si/slovenija/referendumi-2026) - zakon, proti kateremu je treba biti iz povsem ekonomskih in ne političnih razlogov, kar potrdi tudi matematika naših virov 
