@@ -1,12 +1,12 @@
 ---
 layout: 	post
-title:  	"Delovna kopija 💾"
-number: 	"#340 aka S07E68"
+title:  	"JEK2 in Sydneyska opera: nekaj milijard kasneje 🏗️"
+number: 	"#341 aka S07E69"
 categories:	epizode
-permalink:	/340/
-tagline: 	"Zdravo. Tokrat ne vemo, kje smo in kam gremo, zato se raje lotimo podcasta o blaginji, se vprašamo, kdo bo prvi pred zid ob prihajajoči revoluciji, in ugotovimo, da so privatni vrtci mit, interventni zakon pa igra s številkami."
-image:		/assets/img/340@2x.jpg
-cover:		/assets/img/cover/340 img@2x.png
+permalink:	/341/
+tagline: 	"Zdravo. Tokrat primerjamo sydneysko opero in JEK 2, se sprašujemo o Westinghouseu kot posrednikih in ne graditeljih, ugotovimo, da Bog potrebuje denar za preskakovanje vrste v Gardalandu, ter beremo Zadnjo priložnost, kjer Karl in Richard rešujeta invazivne zajce na Mauritiusu."
+image:		/assets/img/341@2x.jpg
+cover:		/assets/img/cover/341 img@2x.png
 apple:		
 overcast:	
 podkite:	
@@ -18,14 +18,13 @@ youtube:
 embed:		
 podfollow:	
 published:	false
-date: 		2026-11-29 06:00 +0200
-tags: [Zadnja priložnost, Balkanski špijun, denar, George Carlin, Giordano Bruno, hvalazavseribe.si, interventni zakon, Ljubljana, mega-cerkev, referendumi, vera, volitve, vrtci]
-cover_hint:	večer v rimu, temen trg, ki ga osvetljuje grmada (ogenj), na katerem gori neznani fizik (postavi v čas, ko so v rimu zakurili Giordana Bruna)
+date: 		2026-12-06 06:00 +0200
+tags: [Zadnja priložnost, bog, brezžični prenos energije, Carl Jones, ChatGPT, denar, ekologija, Gardaland, Hermès Birkin, izumirajoče vrste, izumrtje, jedrska energija, JEK2, Nova zaveza, religija, Stara zaveza, Sydneyska operna hiša, Tesla, umetna inteligenca, umetnost, Westinghouse]
 ---
 
-Zdravo. Tokrat začnemo z vprašanjem, v koliko slovenskih družinah je kdajkoli izrečen stavek "Oče, nedelja je! Hvala, da gremo skupaj k maši." in se počasi prelevimo v lastno evangeličansko oddajo, kjer vam obljubimo, da se bodo vse vaše molitve uresničile. Če ne, ste pa premalo nakazali. Dotaknite se ekrana, [hvalazavseribe.si](https://hvalazavseribe.si) in energija bo potekla.
+Zdravo. Tokrat začnemo LLM-jih, luknjah, pridnih bedakih in o Sydneyski operi, kot sinonimu za 
 
-Vmes obdelamo Platonovo idejo, da bi vse čez določeno starost poslali "na deželo" (v Maribor), javne in privatne vrtce (kjer ugotovimo, da je za ta denar javni dejansko kar v redu) in se spomnimo na referendum ter drugi krog županskih volitev. Še to: matematiki bodo šli prvi pred zid (in ne marketingarji), fizike pa bomo prižigali namesto ulične razsvetljave.
+Sydneyska opera je bila projekt štirih let in 7 milijonov, pa je trajala 14 let in stala 102 milijona; podobno gledamo JEK 2, kjer bi radi funkcionalnost pred lepoto in kjer elektriko plačujemo, ker Bog rabi denar (menda ima gambling problem, v Gardalandu je videl skip the line). Pri knjigi spoznamo Karla, ekscentričnega reševalca vrst na Mauriciusu, invazivne vrste, zajce, netopirje in golobe, ter steklenico ruma.
 
 {% include player.html %}
 {% include poslusaj.html %}
@@ -34,9 +33,11 @@ Vmes obdelamo Platonovo idejo, da bi vse čez določeno starost poslali "na dež
 
 #### Zapiski
  
-- 🙏 [Aleš Štrancar: "Oče, nedelja je! Hvala, da gremo skupaj k maši."](https://www.reddit.com/r/Slovenia/comments/1xzbmr8/ale%C5%A1_%C5%A1trancar_o%C4%8De_nedelja_je_hvala_da_gremo/) - Aleš Štrancar se svojemu očetu zahvaljuje, da so šli v nedeljo skupaj k maši. Z drugimi besedami stavek, ki ga noben otrok še nikoli izrekel prostovoljno. 
-- 🎵 [Phil Collins - Jesus He Knows Me](https://www.youtube.com/watch?v=k2M1Vjkb4F4) - znameniti komad o televangelistih in prosperity gospel, ki ga parafraziramo ob ideji o lastnem preacher podcastu s "touch the screen" formatom 
-- 🎭 [George Carlin o Bogu in denarju](https://www.youtube.com/watch?v=MeSSwKffj9o) - ameriški komik, ki je pronicljivo ugotovil, da Bog vse vidi in vse zmore, ampak nekako vedno rabi denar 
-- 🔥 [Giordano Bruno](https://sl.wikipedia.org/wiki/Giordano_Bruno) - italijanski filozof in dominikanec, ki so ga leta 1600 sežgali na Campo de' Fiori v Rimu, pravijo pa, da je bil trg tisti večer res lepo razsvetljen 
-- 🎬 [Balkanski špijun](https://sl.wikipedia.org/wiki/Balkanski_%C5%A1pijun) - kultni jugoslovanski film iz leta 1984, iz katerega si sposodimo enega od citatov 
-- 🗳️ [Referendum o interventnem zakonu](https://www.rtvslo.si/slovenija/referendumi-2026) - zakon, proti kateremu je treba biti iz povsem ekonomskih in ne političnih razlogov, kar potrdi tudi matematika naših virov 
+- ⚛️ [JEK2](https://jek2.si/) - uradna stran načrtovanega drugega bloka jedrske elektrarne Krško, ki vam bo povedala, kdo je najbolj kul in najbolj v redu, čeprav pri tretji mizi od šanka kroži govorica, da najboljše nuklearke gradijo Kitajci, ki pa jih seveda ne maramo 
+- ⚛ [Drugi blok jedrske elektrarne Krško](https://sl.wikipedia.org/wiki/Drugi_blok_jedrske_elektrarne_Kr%C5%A1ko) - JEK2 je bil leta 2015 ocenjen na 3,5 milijarde evrov, zdaj kaže na 10 do 15, realno pa nekje pri sidneyski operi, le Vsemogočnega Boba™ lahko prosimo, da ne bo 15-krat dražja kot je bila sprva načrtovano
+- 🎭 [Sydneyska operna hiša](https://en.wikipedia.org/wiki/Sydney_Opera_House) - najbolj fotografirana stavba na svetu, ki so jo gradili 14 let namesto štirih in jo zaključili za 102 milijona dolarjev namesto 7, zvok pa je zanič ... a na razglednicah zgleda odlično 
+- 🔋 [Westinghouse Electric Company](https://en.wikipedia.org/wiki/Westinghouse_Electric_Company) - ameriški posrednik za jedrsko tehnologijo, s katerim se Slovenija dogovarja o JEK 2, čeprav po šankih pravijo, da sami ne gradijo nič in da so njihovi reaktorji preslabi in prestari 
+- 🏛️ [Sagrada Família](https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia) - Gaudijeva bazilika v Barceloni, ki jo gradijo že več kot 140 let, baje pa se je familija zdaj zagrala, da bo končno letos 
+- ⚡ [Nikola Tesla in brezžični prenos energije](https://en.wikipedia.org/wiki/Wardenclyffe_Tower) - izumitelj, ki je že leta 1900 nekaj govoril o brezžičnem prenosu energije in bi po našem mnenju zrihtal tudi zajetje strele, če ne bi pač umrl 
+- 👜 [Hermès Birkin](https://en.wikipedia.org/wiki/Birkin_bag) - torbica, kjer če imaš čas čakati dve leti, je pač 25 jurjev, če se ti mudi, je pa 70 ... po istem principu deluje tudi Bog s skip-the-line molitvami 
+- 🎢 [Gardaland](https://www.gardaland.it/) - italijanski zabaviščni park, kjer je Bog dobil idejo za skip-the-line sistem uslišanja molitev 

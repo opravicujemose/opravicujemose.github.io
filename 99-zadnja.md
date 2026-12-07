@@ -5,5 +5,5 @@ redirect_from:
 - /zadnja/
 - /instagram/
 - /ig/
-redirect_to: https://podfollow.com/opravicujemose/episode/19f760c347ed215091c893dd34559a9e66c310b7/view
+redirect_to: https://podfollow.com/opravicujemose/episode/2111a97ab008d29f6d8573aa47e9c9c6f5736e89/view
 ---
