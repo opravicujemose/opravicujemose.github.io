@@ -27,7 +27,7 @@ description: Seznam komadov tedna, ki so se pojavili v podkastu Opravičujemo se
       <div class="song-item">
 
         <h3 class="song-title">
-          <a href="{{ song.youtube }}" target="_blank" rel="noopener">
+          <a href="{{ song.youtube | escape }}" target="_blank" rel="noopener">
             {{ song.artist }} – <i>{{ song.title }}</i></a> {% if song.year %} ({{ song.year }}){% endif %}
         </h3>
 
@@ -35,7 +35,7 @@ description: Seznam komadov tedna, ki so se pojavili v podkastu Opravičujemo se
 
           <div class="song-thumb">
             <img
-              src="{{ yt_thumb }}"
+              src="{{ yt_thumb | escape }}"
               alt="{{ song.artist | escape }} – {{ song.title | escape }}"
               loading="lazy">
           </div>
