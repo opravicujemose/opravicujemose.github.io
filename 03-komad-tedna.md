@@ -36,7 +36,7 @@ description: Seznam komadov tedna, ki so se pojavili v podkastu Opravičujemo se
           <div class="song-thumb">
             <img
               src="{{ yt_thumb }}"
-              alt="{{ song.artist }} – {{ song.title }}"
+              alt="{{ song.artist | escape }} – {{ song.title | escape }}"
               loading="lazy">
           </div>
 
